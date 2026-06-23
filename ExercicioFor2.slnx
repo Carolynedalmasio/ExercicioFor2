@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="Ex01/Ex01.csproj" />
+  <Project Path="Ex02/Ex02.csproj" />
+  <Project Path="Ex03/Ex03.csproj" />
+  <Project Path="Ex04/Ex04.csproj" />
+  <Project Path="Ex05/Ex05.csproj" />
+  <Project Path="Ex06/Ex06.csproj" Id="1f68c4d4-700b-4d7f-bd39-061a7e53d9b4" />
+  <Project Path="Ex07/Ex07.csproj" Id="2587e71f-00f7-4c19-bbc8-0e5e77ef1897" />
+  <Project Path="Ex08/Ex08.csproj" Id="9daf2ac9-68d9-45ef-9627-9cb68440cd39" />
+  <Project Path="Ex09/Ex09.csproj" Id="8e403cb3-dd2d-4aed-b7aa-a81d4f8b1d09" />
+  <Project Path="Ex10/Ex10.csproj" Id="91e9f59f-871a-4cbd-b879-08ac271b36ec" />
+</Solution>
