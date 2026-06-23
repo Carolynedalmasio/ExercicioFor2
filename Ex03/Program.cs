@@ -1,23 +1,23 @@
-﻿double maiorTemp, menorTemp, Tempe;
+﻿double MaiorTemp, MenorTemp, Tempe;
  Console.WriteLine("Digite é a temperatura:");
 Tempe = double.Parse(Console.ReadLine());
-maiorTemp = Tempe;
-menorTemp = Tempe;
+MaiorTemp = Tempe;
+MenorTemp = Tempe;
 
 for (int i = 2; i <= 8; i++)
 {
     Console.WriteLine($"Digite a temperatura {Tempe}:");
 
-    if (Tempe > maiorTemp)
+    if (Tempe > MaiorTemp)
     {
-        maiorTemp = Tempe;
+        MaiorTemp = Tempe;
     }
 
-    if (Tempe < menorTemp)
+    if (Tempe < MenorTemp)
     {
-        menorTemp = Tempe;
+        MenorTemp = Tempe;
     }
 
 }
-Console.WriteLine($"Número {maiorTemp}");
-Console.WriteLine($"Número {menorTemp}");
+Console.WriteLine($"Número {MaiorTemp}");
+Console.WriteLine($"Número {MenorTemp}");

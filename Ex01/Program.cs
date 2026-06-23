@@ -1,20 +1,20 @@
-﻿double Diametros = 0, media = 0;
+﻿double diametros = 0, media = 0;
 int PD = 0;
 
 for (int i = 1; i <= 10; i++)
 {
     Console.WriteLine($"Digite o diâmetro da peça atual que você deseja: ");
-    Diametros = Diametros + i;
+    diametros = diametros + i;
 
-    if(Diametros < 14.8 || Diametros > 15.2)
+    if(diametros < 14.8 || diametros > 15.2)
     {
-        Diametros++;
+        diametros++;
     }
 }
-media = Diametros / 10;
+media = diametros / 10;
 
 Console.WriteLine($"Média {media}");
-Console.WriteLine($"O total de peças é: {Diametros}");
+Console.WriteLine($"O total de peças é: {diametros}");
 
 
     

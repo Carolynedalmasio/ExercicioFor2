@@ -4,11 +4,11 @@
     Console.WriteLine("Digite o seu nome:");
     nome = Console.ReadLine();
 
-    int quanEstoque = 0;
+    int QuanEstoque = 0;
     Console.WriteLine("Digite a quantidade de produtos que tem no estoque");
-    quanEstoque = int.Parse(Console.ReadLine());
+    QuanEstoque = int.Parse(Console.ReadLine());
 
-    if(quanEstoque < 5)
+    if(QuanEstoque < 5)
     {
         Console.WriteLine($"ATENÇÃO: O produto {nome} está com estoque crítico!");
     }

@@ -1,17 +1,17 @@
 ﻿using System.Xml.Serialization;
 
-double somaKwh = 0, mediaconsumo = 0, acumulador = 0;
+double SomaKwh = 0, mediaConsumo = 0, Acumulador = 0;
 
 for (int mes = 1; mes <= 6; mes++)
 {
     Console.WriteLine("Solicite o consumo em kWh");
-    somaKwh = int.Parse(Console.ReadLine());
+    SomaKwh = int.Parse(Console.ReadLine());
 
-    acumulador = acumulador + somaKwh;
+    Acumulador = Acumulador + SomaKwh;
 
-    mediaconsumo = acumulador / 6;
+    mediaConsumo = Acumulador / 6;
 
-    if(mediaconsumo > 300)
+    if(mediaConsumo > 300)
     {
         Console.WriteLine($"Alto Consumo");
 

@@ -1,9 +1,9 @@
-﻿int totalVendas, FatuTotal = 0, maiorVenda = 0, Valor;
+﻿int totaVendas, FatuTotal = 0, maiorVenda = 0, Valor;
 
 Console.WriteLine("Digite a quantidade total de vendas: ");
-totalVendas = int.Parse(Console.ReadLine());
+totaVendas = int.Parse(Console.ReadLine());
 
-for (int i = 0; i < totalVendas; i++)
+for (int i = 0; i < totaVendas; i++)
 {
     Console.WriteLine("Digite o valor total de vendas: ");
     Valor = int.Parse(Console.ReadLine());

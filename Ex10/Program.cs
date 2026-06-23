@@ -1,4 +1,4 @@
-﻿double totaReembolsado = 0.0, totaDoBolso = 0.0, valorIntegra = 0;
+﻿double totaReembolsado = 0.0, totaDoBolso = 0.0, ValorIntegra = 0;
 int gasto = 0;
 
 for(int i = 1; i <= 5; i++)
@@ -8,7 +8,7 @@ for(int i = 1; i <= 5; i++)
 
     if (gasto <= 150.0)
     {
-        valorIntegra = valorIntegra + totaReembolsado;
+        ValorIntegra = ValorIntegra + totaReembolsado;
 
     }
     else if(gasto > 150.0)

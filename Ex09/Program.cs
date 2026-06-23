@@ -1,26 +1,25 @@
-﻿double preco = 0, totalbruto = 0;
-double desconto = 0, totaldesconto = 0;
+﻿double Preco = 0, totaBruto = 0, Desconto = 0, totaDesconto = 0;
 
 for (int i = 1; i <= 10; i++)
 {
     Console.WriteLine("Digite o peço do produto: ");
-    preco = double.Parse(Console.ReadLine());
+    Preco = double.Parse(Console.ReadLine());
 
-    totalbruto = totalbruto + preco;
+    totaBruto = totaBruto + Preco;
 
-    if (preco >= 100.00)
+    if (Preco >= 100.00)
     {
-        desconto = preco * 0.10;
-        totaldesconto = totaldesconto + desconto;
+        Desconto = p=Preco * 0.10;
+        totaDesconto = totaDesconto + Desconto;
     }
     else
     {
-        desconto = preco * 0.05;
-        totaldesconto = totaldesconto + desconto;
+        Desconto = Preco * 0.05;
+        totaDesconto = totaDesconto + Desconto;
     }
 }
 
 
-double total = totalbruto - totaldesconto;
+double total = totaBruto - totaDesconto;
 
 Console.WriteLine($"O valor do desconto é de R${total}");

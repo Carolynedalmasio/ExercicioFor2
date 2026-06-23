@@ -2,8 +2,8 @@
 
 for (int i = 1; i <= 15; i++)
 {
-    Console.WriteLine("1- Sim --");
-    Console.WriteLine("2- Não --");
+    Console.WriteLine("1- SIM --");
+    Console.WriteLine("2- NÃO --");
     Console.WriteLine("3- Abstenção-;");
     Console.WriteLine("Selecione: ");
     int opcao = int.Parse(Console.ReadLine());
